@@ -1,0 +1,25 @@
+﻿<Window x:Class="classM_뚫기.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="GK Escape Container" Height="600" Width="1000"
+        Background="#121212" Topmost="True" WindowStyle="None"
+        AllowsTransparency="False" WindowStartupLocation="CenterScreen">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/> <RowDefinition Height="*"/>    </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#1E1E1E" BorderBrush="#333333" BorderThickness="0,0,0,1">
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="BtnOpen" Content="앱 실행 및 가두기" Click="BtnOpen_Click" 
+                        Width="150" Height="35" Margin="10,0" Background="#2D2D2D" Foreground="White"/>
+                <Button x:Name="BtnExit" Content="강제 종료" Click="BtnExit_Click" 
+                        Width="100" Height="35" Margin="5,0" Background="#441111" Foreground="White"/>
+                <TextBlock Text="GEEKPIZ ANTI-CLASSM MODE ACTIVE" VerticalAlignment="Center" 
+                           Foreground="Lime" Margin="20,0" FontWeight="Bold"/>
+            </StackPanel>
+        </Border>
+
+        <Border x:Name="AppContainer" Grid.Row="1" Background="Black"/>
+    </Grid>
+</Window>
